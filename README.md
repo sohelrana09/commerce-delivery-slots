@@ -11,7 +11,7 @@
 
 **Delivery and pickup date and time slots at checkout for Adobe Commerce, with capacity, cut-offs and fees, built as an App Builder app.**
 
-Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Foundations (CCAR-F).
+Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Professional (CCAR-P) and Foundations (CCAR-F).
 
 [Quick start](#quick-start) · [Screenshots](#screenshots) · [Profile format](docs/profiles.md) · [Webhooks and events](docs/webhooks.md) · [Storefront kit](storefront/README.md) · [Contributing](CONTRIBUTING.md)
 
